@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.HelloController">
+   <top>
+      <MenuBar BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="Fájl">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#open" text="Megnyitás" />
+                  <MenuItem mnemonicParsing="false" onAction="#exit" text="Kilépés" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Súgó">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#nevjegy" text="Névjegy" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <MenuButton layoutX="72.0" layoutY="14.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="78.0">
+              <items>
+                <MenuItem fx:id="programok" mnemonicParsing="false" text="Programok" />
+                <MenuItem fx:id="partok" mnemonicParsing="false" text="Pártok" />
+              </items>
+            </MenuButton>
+            <Label layoutX="14.0" layoutY="18.0" text="Category" />
+            <ListView fx:id="ballista" layoutX="38.0" layoutY="54.0" prefHeight="300.0" prefWidth="200.0" />
+            <ListView fx:id="jobblista" layoutX="300.0" layoutY="54.0" prefHeight="300.0" prefWidth="400.0" />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
